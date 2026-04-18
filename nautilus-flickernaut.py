@@ -1,0 +1,1 @@
+/home/mujtaba0150/.local/share/gnome-shell/extensions/flickernaut@imoize.github.io/nautilus-flickernaut.py
